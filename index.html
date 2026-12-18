@@ -45,42 +45,87 @@
       padding: 2rem 1rem;
       background-color: #000000;
     }
+
+    /* Revista principal (arriba, grande) */
+    .revista-principal iframe {
+      width: 100%;
+      height: 750px;
+      border: none;
+      background-color: #000;
+      display: block;
+    }
+
+    /* Tres revistas abajo */
+    .revistas-abajo {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+    .revistas-abajo .revista {
+      flex: 1 1 300px;
+      max-width: 440px;
+    }
+    .revistas-abajo iframe {
+      border: none;
+      width: 100%;
+      height: 320px;
+      background-color: #000;
+      display: block;
+    }
+
+    @media (max-width: 700px) {
+      .revista-principal iframe { height: 450px; }
+    }
   </style>
 </head>
 <body>
 
 <div class="main-container">
 
-  <!-- EDICIÓN ESPECIAL 2026 -->
-  <div>
+  <!-- NUEVA REVISTA (ARRIBA, GRANDE) -->
+  <!-- Cambia el título, el subtítulo y el DOI cuando los tengas -->
+  <div class="revista-principal" style="margin-bottom: 50px;">
     <h3 style="color: #ffd966; text-align: center; margin-bottom: 5px; font-size: 28px; font-family: 'Times New Roman', serif; font-weight: bold; margin-top: 0;">
-      Edición Especial 2026
+      Nueva Edición
     </h3>
-    <p style="color: #ffffff; text-align: center; margin-bottom: 25px; font-size: 18px; font-family: 'Times New Roman', serif; font-style: italic;">
-      Artes para la Paz - Vivencias, Reflexiones y Aprendizajes desde el Congreso Iberoamericano de Educación Artística y Cultural
+    <p style="color: #ffffff; text-align: center; margin-bottom: 25px; font-size: 18px; font-style: italic;">
+      Título o subtítulo de la nueva revista
     </p>
 
-    <div style="margin-bottom: 50px;">
+    <iframe 
+      allowfullscreen="allowfullscreen" 
+      allow="autoplay; fullscreen; clipboard-write" 
+      scrolling="no" 
+      class="fp-iframe" 
+      src="https://heyzine.com/flip-book/0bf09ecd19.html">
+    </iframe>
+  </div>
+
+  <!-- TRES REVISTAS ABAJO -->
+  <div class="revistas-abajo">
+
+    <!-- EDICIÓN ESPECIAL 2026 -->
+    <div class="revista">
+      <h3 style="color: #ffd966; text-align: center; margin-bottom: 5px; font-size: 20px; font-family: 'Times New Roman', serif;">Edición Especial 2026 - Artes para la Paz</h3>
+      <p style="color: #ffffff; text-align: center; margin-bottom: 12px; font-size: 14px; font-family: 'Times New Roman', serif; font-style: italic;">Vivencias, Reflexiones y Aprendizajes desde el Congreso Iberoamericano de Educación Artística y Cultural</p>
       <iframe 
         allowfullscreen="allowfullscreen" 
         allow="clipboard-write" 
         scrolling="no" 
         class="fp-iframe" 
-        src="https://heyzine.com/flip-book/66016c5a29.html" 
-        style="border: none; width: 100%; height: 600px; background-color: #000; display: block;">
+        src="https://heyzine.com/flip-book/66016c5a29.html">
       </iframe>
-      <div style="text-align: center; margin-top: 20px;">
+      <div style="text-align: center; margin-top: 12px;">
         <a href="https://doi.org/10.5281/zenodo.20635048" target="_blank" rel="noopener">
           <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.20635048.svg" alt="DOI Edición Especial 2026">
         </a>
       </div>
     </div>
-  </div>
 
-  <!-- EDICIÓN 2 Y EDICIÓN 1 -->
-  <div style="display: flex; flex-wrap: wrap; gap: 30px; justify-content: center; margin-bottom: 40px;">
-    
-    <div style="width: 48%; min-width: 350px; max-width: 550px;">
+    <!-- EDICIÓN 2 -->
+    <div class="revista">
       <h3 style="color: #ffd966; text-align: center; margin-bottom: 5px; font-size: 20px; font-family: 'Times New Roman', serif;">Edición 2 - Voces que Habitan el Territorio</h3>
       <p style="color: #ffffff; text-align: center; margin-bottom: 12px; font-size: 14px; font-family: 'Times New Roman', serif; font-style: italic;">(2026)</p>
       <iframe 
@@ -88,8 +133,7 @@
         allow="clipboard-write" 
         scrolling="no" 
         class="fp-iframe" 
-        src="https://heyzine.com/flip-book/35239cf8ed.html" 
-        style="border: none; width: 100%; height: 320px; background-color: #000; display: block;">
+        src="https://heyzine.com/flip-book/35239cf8ed.html">
       </iframe>
       <div style="text-align: center; margin-top: 12px;">
         <a href="https://doi.org/10.5281/zenodo.18749544" target="_blank" rel="noopener">
@@ -98,7 +142,8 @@
       </div>
     </div>
 
-    <div style="width: 48%; min-width: 350px; max-width: 550px;">
+    <!-- EDICIÓN 1 -->
+    <div class="revista">
       <h3 style="color: #ffd966; text-align: center; margin-bottom: 5px; font-size: 20px; font-family: 'Times New Roman', serif;">Edición 1 - Rostros y Raíces de América Latina</h3>
       <p style="color: #ffffff; text-align: center; margin-bottom: 12px; font-size: 14px; font-family: 'Times New Roman', serif; font-style: italic;">(2025)</p>
       <iframe 
@@ -106,8 +151,7 @@
         allowfullscreen="allowfullscreen" 
         allow="clipboard-write" 
         scrolling="no" 
-        class="fp-iframe" 
-        style="border: none; width: 100%; height: 320px; background-color: #000; display: block;">
+        class="fp-iframe">
       </iframe>
       <div style="text-align: center; margin-top: 12px;">
         <a href="https://doi.org/10.5281/zenodo.17065271" target="_blank" rel="noopener">
@@ -115,6 +159,7 @@
         </a>
       </div>
     </div>
+
   </div>
 
   <!-- BOTÓN -->
